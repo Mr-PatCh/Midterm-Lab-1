@@ -1,0 +1,36 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+.navCustom{
+    background-color:#FFA923;
+    position: sticky;
+    top: 0;
+}
+.navbar-brand{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.custom-hero-img {
+    min-height: 100vh;
+    object-fit: cover;
+}
+
+
+.custom-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Box Dimensions */
+.custom-img-box {
+    height: 220px;
+    object-fit: cover;
+    background-color: #e9ecef;
+}
